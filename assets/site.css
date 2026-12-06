@@ -417,3 +417,10 @@ svg.risk { display: block; height: auto; touch-action: pan-y; cursor: crosshair;
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: 0s !important; transition-duration: 0s !important; }
 }
+
+/* Proofloom walkthrough: a self-hosted still that links out, so the page loads nothing from YouTube. */
+.video-link { display: grid; margin-top: 16px; border: 1px solid var(--rule); border-radius: 14px; overflow: hidden; text-decoration: none; color: var(--ink); background: var(--surface); }
+.video-link img { display: block; width: 100%; height: auto; }
+.video-link span { padding: 12px 16px; font-weight: 600; }
+.video-link span::before { content: "\25B6\00a0\00a0"; color: var(--proof); }
+.video-link:hover span, .video-link:focus-visible span { color: var(--proof); }
